@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+*.epub
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.xhtml
+*.zip
+*.log
